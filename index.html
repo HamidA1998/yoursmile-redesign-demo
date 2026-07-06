@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Smile Clinic Redesign Demo</title>
+    <meta
+      name="description"
+      content="A conversion-focused redesign demo for a Manchester cosmetic dental clinic with stronger trust signals, clearer treatment journeys, and practical AI patient tools."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top">
+          <span class="brand-mark">YS</span>
+          <span>
+            <strong>Your Smile Clinic</strong>
+            <small>Manchester cosmetic dentistry</small>
+          </span>
+        </a>
+        <nav class="nav">
+          <a href="#treatments">Treatments</a>
+          <a href="#ai-tools">AI tools</a>
+          <a href="#proof">Results</a>
+          <a href="#contact">Book</a>
+        </nav>
+        <a class="button button-primary" href="#contact">Free smile consult</a>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Redesign demo built after a live-site conversion audit</p>
+            <h1>Confident cosmetic dentistry, explained clearly and booked faster.</h1>
+            <p class="hero-text">
+              This demo fixes the weak points common on older clinic websites: unclear
+              differentiation, buried proof, vague treatment pathways, and too much
+              friction before a patient is ready to enquire.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#matcher">Try SmileMatch AI</a>
+              <a class="button button-secondary" href="#treatments">See treatment journeys</a>
+            </div>
+            <ul class="hero-points">
+              <li>Transparent starting prices and finance prompts</li>
+              <li>Visible awards, reviews, and clinician credibility</li>
+              <li>AI pre-qualification before the consultation call</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="orb orb-coral"></div>
+            <div class="orb orb-mint"></div>
+            <div class="frame-card">
+              <div class="frame-grid">
+                <article>
+                  <span>Patients helped</span>
+                  <strong>3,200+</strong>
+                </article>
+                <article>
+                  <span>Average rating</span>
+                  <strong>4.9/5</strong>
+                </article>
+                <article>
+                  <span>Consult response</span>
+                  <strong>&lt; 10 min</strong>
+                </article>
+                <article>
+                  <span>Finance options</span>
+                  <strong>0% available</strong>
+                </article>
+              </div>
+              <div class="result-card">
+                <p>AI smile summary</p>
+                <strong>Composite bonding + whitening looks like the strongest fit.</strong>
+                <span>
+                  Based on cosmetic goals, desired speed, and comfort preferences.
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="signal-strip">
+          <div>
+            <strong>What this redesign changes</strong>
+            <span>Sharper value proposition, clearer trust, less booking friction</span>
+          </div>
+          <div>
+            <strong>Why it matters</strong>
+            <span>More qualified leads and fewer drop-offs before consultation</span>
+          </div>
+          <div>
+            <strong>Best-fit for</strong>
+            <span>Invisalign, whitening, veneers, bonding, and smile makeovers</span>
+          </div>
+        </section>
+
+        <section class="section split-section" id="proof">
+          <div class="section-heading">
+            <p class="eyebrow">Where clinic sites usually lose customers</p>
+            <h2>The biggest conversion leaks this concept fixes</h2>
+          </div>
+          <div class="audit-grid">
+            <article class="audit-card">
+              <span class="pill">Leak 01</span>
+              <h3>Generic headline, weak differentiation</h3>
+              <p>
+                Patients deciding between Manchester cosmetic dentists need to know why this
+                clinic is worth contacting now, not after scrolling through a long template page.
+              </p>
+            </article>
+            <article class="audit-card">
+              <span class="pill">Leak 02</span>
+              <h3>Not enough proof near the first CTA</h3>
+              <p>
+                Awards, reviews, clinician experience, and before-and-after confidence gains
+                should appear before patients are asked to book.
+              </p>
+            </article>
+            <article class="audit-card">
+              <span class="pill">Leak 03</span>
+              <h3>No guided path to the right treatment</h3>
+              <p>
+                Many patients know the problem, not the treatment. They need a gentle guided
+                route from concern to likely solution.
+              </p>
+            </article>
+            <article class="audit-card">
+              <span class="pill">Leak 04</span>
+              <h3>Money friction appears too late</h3>
+              <p>
+                Prices, finance, and timing expectations should be visible earlier so users do
+                not disappear to compare elsewhere.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section matcher-section" id="matcher">
+          <div class="section-heading narrow">
+            <p class="eyebrow">AI feature concept</p>
+            <h2>SmileMatch AI gives unsure patients a better first step than “Book now”</h2>
+            <p>
+              A simple guided assistant helps patients self-identify their likely treatment
+              direction before they speak to the clinic.
+            </p>
+          </div>
+          <div class="matcher-shell">
+            <form class="matcher-form" id="smile-form">
+              <label>
+                Main concern
+                <select id="concern">
+                  <option value="alignment">Crooked or crowded teeth</option>
+                  <option value="brightness">Stained or darker teeth</option>
+                  <option value="shape">Chipped, uneven, or worn edges</option>
+                  <option value="missing">Missing teeth</option>
+                </select>
+              </label>
+              <label>
+                Desired speed
+                <select id="speed">
+                  <option value="fast">As quickly as possible</option>
+                  <option value="balanced">Balance speed and budget</option>
+                  <option value="careful">I want the most conservative route</option>
+                </select>
+              </label>
+              <label>
+                Budget comfort
+                <select id="budget">
+                  <option value="entry">Entry</option>
+                  <option value="mid">Mid-range</option>
+                  <option value="premium">Premium</option>
+                </select>
+              </label>
+              <button class="button button-primary" type="submit">Generate suggestion</button>
+            </form>
+
+            <aside class="matcher-result" id="matcher-result" aria-live="polite">
+              <p class="result-label">Suggested route</p>
+              <h3>Composite bonding with whitening</h3>
+              <p>
+                Good for patients who want a fast cosmetic uplift with visible change and
+                relatively low treatment time.
+              </p>
+              <ul>
+                <li>Likely starting point: digital consultation and photos</li>
+                <li>Questions AI can collect before staff follow-up</li>
+                <li>Finance and timeline shown before the enquiry is sent</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section" id="treatments">
+          <div class="section-heading">
+            <p class="eyebrow">Clear journeys</p>
+            <h2>Patients should see paths, not just a long list of treatments</h2>
+          </div>
+          <div class="journey-grid">
+            <article class="journey-card">
+              <span class="journey-kicker">Fast confidence fix</span>
+              <h3>Whitening + bonding</h3>
+              <p>Ideal for chips, spacing, edge refinement, and brighter photos in weeks.</p>
+              <strong>From £350 whitening, bonding after consultation</strong>
+            </article>
+            <article class="journey-card">
+              <span class="journey-kicker">Smile alignment</span>
+              <h3>Invisalign journey</h3>
+              <p>Preview movement, expected timeframe, and retainers before committing.</p>
+              <strong>Timeline estimator and monthly finance prompt</strong>
+            </article>
+            <article class="journey-card">
+              <span class="journey-kicker">Full transformation</span>
+              <h3>Veneers and makeover planning</h3>
+              <p>Best for complex aesthetic goals needing staged, multi-step decision support.</p>
+              <strong>Digital mock-up request and staged treatment roadmap</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-contrast" id="ai-tools">
+          <div class="section-heading">
+            <p class="eyebrow">AI features a clinic like this can actually use</p>
+            <h2>Not gimmicks. Tools that reduce admin and increase booked consultations.</h2>
+          </div>
+          <div class="feature-grid">
+            <article>
+              <h3>Photo-led pre-assessment</h3>
+              <p>
+                Secure intake for smile photos, main concern, urgency, and cosmetic goals so
+                staff reply with context instead of starting from zero.
+              </p>
+            </article>
+            <article>
+              <h3>Instant treatment explainer</h3>
+              <p>
+                Patients can compare Invisalign, bonding, veneers, whitening, and implants in
+                plain English without leaving the site.
+              </p>
+            </article>
+            <article>
+              <h3>Finance fit assistant</h3>
+              <p>
+                An AI prompt flow can qualify budget comfort, interest in 0% finance, and
+                expected timing before the call.
+              </p>
+            </article>
+            <article>
+              <h3>Aftercare concierge</h3>
+              <p>
+                Post-treatment check-ins, retainers reminders, and recovery guidance can be
+                delivered automatically via email or WhatsApp.
+              </p>
+            </article>
+            <article>
+              <h3>Review capture routing</h3>
+              <p>
+                Happy patients can be nudged into public reviews while concerns get routed
+                privately to protect reputation.
+              </p>
+            </article>
+            <article>
+              <h3>Lead scoring for staff</h3>
+              <p>
+                Admin sees which enquiries are cosmetic, urgent, finance-ready, or high intent
+                so callbacks happen in the right order.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Trust should feel tangible</p>
+            <h2>Bring the proof forward before patients hesitate</h2>
+          </div>
+          <div class="proof-layout">
+            <div class="proof-panel">
+              <p class="proof-stat">4.9/5 patient satisfaction</p>
+              <h3>Award-winning cosmetic care with a calmer first consultation</h3>
+              <p>
+                Surface clinician credentials, visible case types, review counts, and real
+                before-and-after explanations near the first action.
+              </p>
+            </div>
+            <div class="testimonial-stack">
+              <blockquote>
+                “I knew what bothered me about my smile, but not which treatment made sense.
+                The guided plan made the first call much easier.”
+              </blockquote>
+              <blockquote>
+                “The finance and timeline answers were on the page before I even enquired.”
+              </blockquote>
+            </div>
+          </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+          <div class="section-heading narrow">
+            <p class="eyebrow">Conversion-first final CTA</p>
+            <h2>Give patients three easy ways to start</h2>
+          </div>
+          <div class="contact-grid">
+            <article>
+              <h3>Book a smile consultation</h3>
+              <p>Best for high-intent patients ready to speak to the clinic team.</p>
+              <a class="text-link" href="/">Launch booking flow</a>
+            </article>
+            <article>
+              <h3>Send photos for AI triage</h3>
+              <p>Best for people who want a likely treatment direction before calling.</p>
+              <a class="text-link" href="#matcher">Open SmileMatch AI</a>
+            </article>
+            <article>
+              <h3>Ask about pricing and finance</h3>
+              <p>Best for patients comparing options and trying to understand affordability.</p>
+              <a class="text-link" href="#ai-tools">See finance-fit feature</a>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
